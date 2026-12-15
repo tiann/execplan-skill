@@ -1,5 +1,7 @@
 # ExecPlan Skills
 
+> 简体中文简介：一个 Agent Skill，让 AI 编程 agent 能自主啃下复杂、长周期的实现任务
+
 > **References:**
 > - [Codex Execution Plans](https://cookbook.openai.com/articles/codex_exec_plans) — OpenAI Cookbook
 > - [Video Introduction](https://www.youtube.com/watch?v=Gr41tYOzE20) — YouTube
